@@ -1,15 +1,15 @@
 # Printed parts
 |Image|Name|Lot|Comments|
 |---|---|---|---|
-|<img src="Mini-Kame / Imagenes de Referencia / Imagenes piezas /Cabeza_Tapa.png" width="150" align="center"> |[Cabeza_Tapa.stl](https://github.com/20leunam/Mini-Kame/blob/master/STLs/Cabeza_Tapa.stl)|x1||
-|<img src="Mini-Kame / Imagenes de Referencia / Imagenes piezas /Cabeza_caja.png" width="150" align="center">|[Cabeza_Caja.stl](https://github.com/20leunam/Mini-Kame/blob/master/STLs/Cabeza_Caja.stl)|x1||
-|<img src="Mini-Kame / Imagenes de Referencia / Imagenes piezas /Hombro_Izquierdo.png.png" width="150" align="center">|[Hombro_Izquierdo.stl](https://github.com/20leunam/Mini-Kame/blob/master/STLs/Hombro_Izquierdo.stl)|x2|_bracket_ in Freecad|
-|<img src="Mini-Kame / Imagenes de Referencia / Imagenes piezas /Hombro_Derecho.png" width="150" align="center">|[Hombro_Derecho.stl](https://github.com/20leunam/Mini-Kame/blob/master/STLs/Hombro_Derecho.stl)|x2|_bracket_ in Freecad|
-|<img src="Mini-Kame / Imagenes de Referencia / Imagenes piezas /Tibia.png" width="150" align="center">|[Tibia.stl](https://github.com/20leunam/Mini-Kame/blob/master/STLs/Tibia.stl)|x4||
-|<img src="Mini-Kame / Imagenes de Referencia / Imagenes piezas /Perone_Derecho.png" width="150" align="center">|[Perone_Derecho.stl](https://github.com/20leunam/Mini-Kame/blob/master/STLs/Peron%C3%A9_Derecho.stl)|x2|_legB_ in Freecad|
-|<img src="Mini-Kame / Imagenes de Referencia / Imagenes piezas /Perone_Izquierdo.png" width="150" align="center">|[Perone_Izquierdo.stl](https://github.com/20leunam/Mini-Kame/blob/master/STLs/Peron%C3%A9_Izquierdo.stl)|x2|_legB_ in Freecad|
-|<img src="Mini-Kame / Imagenes de Referencia / Imagenes piezas /Pata_Derecha.png" width="150" align="center">|[Pata_Derecha.stl](https://github.com/20leunam/Mini-Kame/blob/master/STLs/Pata_Derecha.stl)|x2||
-|<img src="Mini-Kame / Imagenes de Referencia / Imagenes piezas /Pata_Izquierda.png" width="150" align="center">|[Pata_Izquierda.stl](https://github.com/20leunam/Mini-Kame/blob/master/STLs/Pata_Izquierda.stl)|x2||
+|<img src="https://raw.githubusercontent.com/20leunam/Mini-Kame/master/Imagenes%20de%20referencia/Imagenes%20piezas/Cabeza_Tapa.png" width="150" align="center"> |[Cabeza_Tapa.stl](https://github.com/20leunam/Mini-Kame/blob/master/STLs/Cabeza_Tapa.stl)|x1||
+|<img src="https://raw.githubusercontent.com/20leunam/Mini-Kame/master/Imagenes%20de%20referencia/Imagenes%20piezas/Cabeza_caja.png" width="150" align="center">|[Cabeza_Caja.stl](https://github.com/20leunam/Mini-Kame/blob/master/STLs/Cabeza_Caja.stl)|x1||
+|<img src="https://raw.githubusercontent.com/20leunam/Mini-Kame/master/Imagenes%20de%20referencia/Imagenes%20piezas/Hombro_Izquierdo.png" width="150" align="center">|[Hombro_Izquierdo.stl](https://github.com/20leunam/Mini-Kame/blob/master/STLs/Hombro_Izquierdo.stl)|x2|_bracket_ in Freecad|
+|<img src="https://raw.githubusercontent.com/20leunam/Mini-Kame/master/Imagenes%20de%20referencia/Imagenes%20piezas/Hombro_Derecho.png" width="150" align="center">|[Hombro_Derecho.stl](https://github.com/20leunam/Mini-Kame/blob/master/STLs/Hombro_Derecho.stl)|x2|_bracket_ in Freecad|
+|<img src="https://raw.githubusercontent.com/20leunam/Mini-Kame/master/Imagenes%20de%20referencia/Imagenes%20piezas/Tibia.png" width="150" align="center">|[Tibia.stl](https://github.com/20leunam/Mini-Kame/blob/master/STLs/Tibia.stl)|x4||
+|<img src="https://raw.githubusercontent.com/20leunam/Mini-Kame/master/Imagenes%20de%20referencia/Imagenes%20piezas/Perone_Derecho.png" width="150" align="center">|[Perone_Derecho.stl](https://github.com/20leunam/Mini-Kame/blob/master/STLs/Peron%C3%A9_Derecho.stl)|x2|_legB_ in Freecad|
+|<img src="https://raw.githubusercontent.com/20leunam/Mini-Kame/master/Imagenes%20de%20referencia/Imagenes%20piezas/Perone_Izquierdo.png" width="150" align="center">|[Perone_Izquierdo.stl](https://github.com/20leunam/Mini-Kame/blob/master/STLs/Peron%C3%A9_Izquierdo.stl)|x2|_legB_ in Freecad|
+|<img src="https://raw.githubusercontent.com/20leunam/Mini-Kame/master/Imagenes%20de%20referencia/Imagenes%20piezas/Pata_Derecha.png" width="150" align="center">|[Pata_Derecha.stl](https://github.com/20leunam/Mini-Kame/blob/master/STLs/Pata_Derecha.stl)|x2||
+|<img src="https://raw.githubusercontent.com/20leunam/Mini-Kame/master/Imagenes%20de%20referencia/Imagenes%20piezas/Pata_Izquierda.png" width="150" align="center">|[Pata_Izquierda.stl](https://github.com/20leunam/Mini-Kame/blob/master/STLs/Pata_Izquierda.stl)|x2||
 # Electronic
 |Image|Name|Lot|Comments|
 |---|---|---|---|
