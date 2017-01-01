@@ -13,9 +13,11 @@
 # Electronic
 |Image|Name|Lot|Comments|
 |---|---|---|---|
-|<img src="https://www.hobbyking.com/hobbyking/store/catalog/s306tgyhv-24764.jpg" width="150" align="center">|Turnigy TGY-306G-HV|x8|Rebranded KST servos|
-|<img src="http://www.hobbyking.com/hobbyking/store/catalog/N460-2S-25(1).jpg" width="150" align="center">|Turnigy nano-tech 460mah 2S|x1||
-||Control board|x1|Controller of choice|
+|<img src="http://electronicastore.net/wp-content/uploads/2016/02/Servomotor-Sg90.jpg" width="150" align="center">|Servo sg90|x8|Rebranded KST servos|
+|<img src="http://g04.a.alicdn.com/kf/HTB1qAZkLpXXXXcxXXXXq6xXFXXXs/Salvaje-Del-Escorpi%C3%B3n-500-mAh-25C-MAX-35C-JST-Enchufe-de-la-Bater%C3%ADa-Lipo-7-4.jpg" width="150" align="center">|Bateria lipo 2S 500mah |x1|Diseñado para las dimensiones de la imagen 57x30x9,3|
+|<img src="http://tienda.bricogeek.com/2982-thickbox_default/modulo-bluetooth-hc-05.jpg" width="150" align="center">|Modulo Bluethooth HC-05|x1||
+|<img src="https://ae01.alicdn.com/kf/HTB1znosKpXXXXbkXXXXq6xXFXXXK/MP1584EN-ultra-small-DC-DC-3A-power-step-down-adjustable-module-Buck-font-b-Converter-b.jpg" width="150" align="center">|Step-Down 5v|x1|https://es.aliexpress.com/store/product/1PCS-Mini-3A-DC-DC-Converter-Step-Down-Module-Adjustable-3V-5V-16V-For-RC/1769158_32327684936.html?spm=2114.04010208.3.19.UXdVRU&ws_ab_test=searchweb0_0,searchweb201602_0_10065_10068_10000009_10084_10083_10080_10082_10081_10060_10062_10056_10055_10037_10054_10033_10059_10032_10099_10078_10079_10077_426_10103_10073_10102_10096_10052_10050_10107_10106_10051,searchweb201603_0,afswitch_5&btsid=931c0d0a-4779-42e3-9849-7a1e7a573b1a|
+|<img src="http://actrl.cz/blog/wp-content/uploads/nano_ch340_1.jpg" width="150" align="center">|Arduino Nano sin soldar|x1|https://es.aliexpress.com/store/product/5PCS-Nano-3-0-controller-compatible-with-arduino-nano-CH340-USB-driver-NO-CABLE-NANO-V3/1470217_32648343439.html?spm=2114.04010208.3.1.VVSxGn&ws_ab_test=searchweb0_0,searchweb201602_0_10065_10068_10000009_10084_10083_10080_10082_10081_10060_10062_10056_10055_10037_10054_10033_10059_10032_10099_10078_10079_10077_426_10103_10073_10102_10096_10052_10050_10107_10106_10051-10033,searchweb201603_0,afswitch_5&btsid=0da30cd2-81c7-4511-bde1-4190007767e9|
 # Hardware
 |Image|Name|Lot|Comments|
 |---|---|---|---|
