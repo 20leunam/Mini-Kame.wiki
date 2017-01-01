@@ -21,14 +21,12 @@
 # Hardware
 |Image|Name|Lot|Comments|
 |---|---|---|---|
-|<img src="https://www.hobbyking.com/hobbyking/store/catalog/s306tgyhv-sub.jpg" width="150" align="center">|M2 4mm Hex bolt|x4|Included with servos|
-|<img src="http://i.ebayimg.com/images/g/0aoAAOSwp5JWavqs/s-l300.jpg" width="150" align="center">|M2 6mm Hex bolt|x32||
 |<img src="http://uk.rs-online.com/largeimages/F4679789-01.jpg" width="150" align="center">|M3 8mm Hex bolt|x10||
-|<img src="https://www.diy-india.com/shop/5-thickbox_default/m3-allen-head-bolt-socket-head-bolt.jpg" width="150" align="center">|M3 30mm Hex bolt|x12||
-|<img src="http://www.rshelectronics.co.uk/img/p/518-611-large.jpg" width="150" align="center">|M3 nut|x4||
-|<img src="http://www.oxfordnutbolt.com/images/big/pic2.jpg" width="150" align="center">|M3 nyloc nut|x18||
-|<img src="http://www.avidrc.com/shop/images/products/large_819_F693ZZ_3x8x4.jpg" width="150" align="center">|F693ZZ Bearings|x8| They can be replaced by equivalent 3d printed bushings|
+|<img src="https://www.diy-india.com/shop/5-thickbox_default/m3-allen-head-bolt-socket-head-bolt.jpg" width="150" align="center">|M3 25mm Hex bolt|x12||
+|<img src="http://www.rshelectronics.co.uk/img/p/518-611-large.jpg" width="150" align="center">|tuerca M3|x2||
+|<img src="http://www.oxfordnutbolt.com/images/big/pic2.jpg" width="150" align="center">|Tuerca autoblocante M3 |x22||
 # Miscellaneous
 |Image|Name|Lot|Comments|
 |---|---|---|---|
-|<img src="http://ecx.images-amazon.com/images/I/21Wb3ZxpwXL._AC_UL160_SR160,160_.jpg" width="150" align="center">|Adhesive eyes|x2|12mm diameter recommended|
+|<img src="http://ecx.images-amazon.com/images/I/21Wb3ZxpwXL._AC_UL160_SR160,160_.jpg" width="150" align="center">|Adhesive eyes|x2|15mm diameter recommended|
+|<img src="http://farm8.staticflickr.com/7035/6457359193_cd04cb45f5.jpg" width="150" align="center"> |[bigote.stl](https://github.com/20leunam/Mini-Kame/blob/master/STLs/bigote.stl)|x1||
